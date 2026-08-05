@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCRUB"
+  short_description: "Checkpoint, compact, cut, and restart safely"
+  default_prompt: "Use $scrub to checkpoint this task and recommend the right context action."
