@@ -38,8 +38,8 @@ says "the current Codex surface," which on Claude Code means the Agent tool; and
 which is exactly the passive cleanup this framework warns about — Upload first so anything
 dropped is recoverable from disk.
 
-Claude Code caps skill descriptions at 200 characters. The `description` in `SKILL.md` is
-within that limit, so it installs unmodified on both platforms.
+The `description` in `SKILL.md` is deliberately short, so it installs unmodified on both
+platforms.
 
 ## Use
 
