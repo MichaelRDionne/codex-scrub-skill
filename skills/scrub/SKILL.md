@@ -1,6 +1,6 @@
 ---
 name: scrub
-description: "Preserve and recover useful task context with the SCRUB workflow: Subagents, Cut, Reduce, Upload, and Burn. Use when the user says SCRUB, asks to checkpoint a task, wants to compact safely, needs to abandon a bad reasoning trajectory, wants a restartable handoff, or needs to start a clean session without losing verified progress."
+description: "Checkpoint and manage context with SCRUB — Subagents, Cut, Reduce, Upload, Burn. Use when the user says SCRUB, wants to checkpoint a task, compact safely, abandon a bad trajectory, or restart clean."
 ---
 
 # SCRUB
