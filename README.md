@@ -12,6 +12,8 @@ The core rule is simple: write a cold-startable checkpoint before changing conve
 
 ## Install
 
+### Codex
+
 Ask Codex:
 
 ```text
@@ -19,6 +21,25 @@ $skill-installer install https://github.com/MichaelRDionne/codex-scrub-skill/tre
 ```
 
 Or copy `skills/scrub` into your personal Codex skills directory.
+
+### Claude Code
+
+Copy `skills/scrub/SKILL.md` to either location — project-scoped or personal:
+
+```text
+<your-project>/.claude/skills/scrub/SKILL.md
+~/.claude/skills/scrub/SKILL.md
+```
+
+It then surfaces as `/scrub`. `agents/openai.yaml` is Codex-only metadata and is not
+needed. Two wording notes that are descriptive, not functional: the Subagents section
+says "the current Codex surface," which on Claude Code means the Agent tool; and Reduce's
+"manual compaction control" is `/compact`. Claude Code also auto-summarizes long context,
+which is exactly the passive cleanup this framework warns about — Upload first so anything
+dropped is recoverable from disk.
+
+Claude Code caps skill descriptions at 200 characters. The `description` in `SKILL.md` is
+within that limit, so it installs unmodified on both platforms.
 
 ## Use
 
